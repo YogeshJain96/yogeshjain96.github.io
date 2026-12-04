@@ -4,6 +4,12 @@
       `Tinkering... 👨‍💻`
 
     - |
+      #### Hobby Project - Second Brain 👨‍💻🧠
+      `Second-Brain` `Local-First` `LLM-Memory` `LLM-Agnostic`
+
+      Building a Second Brain that acts as a silicon memory to assist with day-to-day tasks. Designed to work offline without an LLM while staying pluggable with any LLM.
+
+    - |
       ### Spoke at Open Source Summit + Embedded Linux Conference Europe 2026 🎤 🐘
       `Speaker` `Open Source Summit` `The Linux Foundation` `Prague` `Europe` `MCP`
 
@@ -11,6 +17,7 @@
       <details>
         <summary><u>Talk Details</u></summary>
         <p><strong>Title:</strong> Building Real-Time, Data-Aware Intelligence with Postgres & Model Context Protocol</p>
+        <strong>Recording:</strong>{{< youtube 8ZDUPr7dfTE >}}
 
         - **Blog post** on this topic - <a href="https://curiousone.in/blog/postgres-and-mcp/" target="_blank">here 🔗</a>
         - More details in <a href="https://sched.co/2Raat" target="_blank">Open Source Summit schedule page here 🔗</a>
@@ -348,3 +355,10 @@
         <summary><u>Computer Literacy Secretary</u></summary>
         <img src="/images/timeline/computer_literacy_secretary.png" alt="Computer Literacy Secretary" title="Computer Literacy Secretary" />
       </details>
+- year: "2005"
+  events:
+    - |
+      ### First experience with Computers & Programming 💻
+      `Logo` `Commands` `Turtle`
+
+      Got introduced to computers and the graphics programming language <a href="https://en.wikipedia.org/wiki/Logo_(programming_language)" target="_blank">**Logo**</a> during Grade 4
